@@ -37,7 +37,6 @@ export default function Dice() {
           z: 0,
           duration: 2,
           ease: "power3.out",
-          onStart: ()=> console.log(animationLoad)
         },
         0
       ).to(
