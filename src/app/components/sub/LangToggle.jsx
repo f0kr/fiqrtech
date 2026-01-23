@@ -17,7 +17,7 @@ export default function LangToggle() {
     return (
 <center className={!isHome ? "hidden" : "max-sm:hidden"}>
   <div
-    className="relative inline-block mx-[5px]"
+    className="relative inline-block"
     onClick={() => toggleLanguage()}
   >
     {/* The input is hidden off-screen and acts as the peer */}
@@ -40,7 +40,7 @@ export default function LangToggle() {
     {/* "On" label */}
     <span
       className="
-        absolute top-[14px] left-0 pl-[2px] w-1/2 text-center
+        absolute top-[9px] left-0 pl-[2px] w-1/2 text-center
         pointer-events-none font-bold text-[12px] uppercase text-[#F36F25]
       "
     >
@@ -49,7 +49,7 @@ export default function LangToggle() {
     {/* "Off" label */}
     <span
       className="
-        absolute top-[14px] right-0 pr-[4px] w-1/2 text-center
+        absolute top-[9px] right-0 pr-[4px] w-1/2 text-center
         pointer-events-none font-bold text-[12px] uppercase text-[#fff]
       "
     >

@@ -2,14 +2,11 @@ import '../globals.css'
 import {NextIntlClientProvider, hasLocale, useTranslations} from 'next-intl';
 import {notFound} from 'next/navigation';
 import {routing} from '../../i18n/routing';
-/* import Header from '../components/Header';
-import Footer from '../components/Footer'; */
 import Providers from './providers' 
 import dynamic from 'next/dynamic';
 import { getTranslations } from 'next-intl/server';
-
-const Header = dynamic(() => import('../components/Header'));
-const Footer = dynamic(() => import('../components/Footer'));
+import Header from '../components/Header';
+import Footer from '../components/Footer';
 
 
 export async function generateMetadata({ params: {locale}}){

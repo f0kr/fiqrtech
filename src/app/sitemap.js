@@ -9,11 +9,5 @@ export default function sitemap() {
       changeFrequency: 'monthly',
       priority: 1,
     },
-    {
-      url: 'https://fiqrtech.com/ourwork',
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
   ];
 }

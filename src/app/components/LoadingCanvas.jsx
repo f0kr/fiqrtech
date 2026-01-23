@@ -40,7 +40,7 @@ export default function LoadingCanvas(){
   }
 
     return(
-        <div className="h-[100vh] w-full bg-[#222222]">
+        <div className="relative min-h-screen h-[100svh] w-full bg-[#222222]">
 
         
 
